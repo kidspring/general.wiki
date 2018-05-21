@@ -1,4 +1,5 @@
-## Github 簡單教學
+## 簡單教學
+* [Github 專案管理平台簡單教學](https://github.com/kidspring/general/wiki/GitHub-%E7%B0%A1%E5%96%AE%E6%95%99%E5%AD%B8)
 
 ## 會議記錄
 * [2018-04-15 / 全美商店](https://github.com/kidspring/general/wiki/%E6%9C%83%E8%AD%B0%E8%A8%98%E9%8C%84---2018-04-15)
