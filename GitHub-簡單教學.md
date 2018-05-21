@@ -5,7 +5,7 @@
 
 ## 內容編輯
 * [如何上傳檔案](https://github.com/kidspring/general/wiki/%E5%A6%82%E4%BD%95%E4%B8%8A%E5%82%B3%E6%AA%94%E6%A1%88)
-* 如何新增檔案
+* [如何新增檔案](https://github.com/kidspring/general/wiki/%E5%A6%82%E4%BD%95%E6%96%B0%E5%A2%9E%E6%AA%94%E6%A1%88)
 * 如何新增圖片
 
 ## 議題管理
