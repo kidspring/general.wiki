@@ -9,4 +9,4 @@
 * [如何新增圖片](https://github.com/kidspring/general/wiki/%E5%A6%82%E4%BD%95%E6%96%B0%E5%A2%9E%E5%9C%96%E7%89%87)
 
 ## 議題管理
-* 如何開新的議題
+* [如何開新的議題](https://github.com/kidspring/general/wiki/%E5%A6%82%E4%BD%95%E9%96%8B%E6%96%B0%E7%9A%84%E8%AD%B0%E9%A1%8C)
